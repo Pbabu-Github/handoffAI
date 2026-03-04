@@ -1,0 +1,4 @@
+-- Seed data is only useful with real auth users.
+-- This file is intentionally minimal since HandoffAI uses Google OAuth.
+-- Nurse profiles are auto-created via the on_auth_user_created trigger.
+-- To demo, sign in with Google and start a shift from the dashboard.
